@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<!-- HTML head containing metadata for webpage structure and appearance -->
+<head>
+    <meta charset="UTF-8">
+    <title>Pet Boarding Application</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 850px; margin: 20px auto; padding: 0 15px; }
+        .header { text-align: center; margin-bottom: 20px; }
+        .logo { width: 200px; height: auto; display: block; margin: 0 auto 10px auto; }
+        .box { border: 1px solid #000000; padding: 15px; margin-bottom: 20px; border-radius: 5px; }
+        .msg { background: #01f83f; border: 1px solid #2f00ff; padding: 10px; margin-bottom: 15px; font-weight: bold; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #2f00ff; padding: 8px; text-align: left; }
+        input, select, button { padding: 6px; margin: 4px 2px; }
+    </style>
+</head>
+<body>
+
+    <!-- Header containing free-use logo and application name-->
+    <div class="header">
+        <img src="{{ url_for('static', filename='Pet_Discount_Logo.png') }}" alt="Pet Boarding Logo" class="logo">
+        <h1>Pet Boarding Application<br>Created By: Austin Leaverton</h1>
+    </div>
+
+    {% if message %}
+        <div class="msg">{{ message }}</div>
+    {% endif %}
+
+    <!-- Available spaces information list -->
+    <div class="box">
+        <h3>Current Available Spaces</h3>
+        <p>
+            <strong>Dogs:</strong>
+            Small ({{ dogSpaces['small'] }}) |
+            Medium ({{ dogSpaces['medium'] }}) |
+            Large ({{ dogSpaces['large'] }})
+            &nbsp;&mdash;&nbsp;
+            <strong>Cats:</strong> {{ catSpaces['available'] }}
+        </p>
+        <form action="/reset" method="POST">
+            <button type="submit">Reset Database</button>
+        </form>
+    </div>
+
+    <!-- Check-In/Intake form with inputs to obtain pet information, split between dog and cat types -->
+    <div class="box">
+        <h3>Pet Intake Form</h3>
+        <form action="/checkin" method="POST">
+            <select name="type" id="petType" onchange="toggleDogFields()">
+                <option value="DOG">DOG</option>
+                <option value="CAT">CAT</option>
+            </select>
+            <input type="text" name="name" placeholder="Pet Name" required>
+            <input type="number" name="age" placeholder="Age (years)" min="0" required>
+            <input type="number" name="stayDays" placeholder="Stay (days)" min="1" required>
+
+            <span id="dogFields">
+                <input type="number" name="weight" id="weightInput" placeholder="Weight (lbs)" step="0.1" min="0.1" required>
+                <select name="grooming">
+                    <option value="No">Grooming: No</option>
+                    <option value="Yes">Grooming: Yes</option>
+                </select>
+            </span>
+
+            <button type="submit">Check In</button>
+        </form>
+    </div>
+
+    <!-- Search function & Checked-in pets table-->
+    <div class="box">
+        <h3>Checked-In Pets</h3>
+        <form action="/" method="GET">
+            <input type="text" name="search" placeholder="Search by pet name..." value="{{ search_query }}">
+            <button type="submit">Search</button>
+            {% if search_query %}
+                <a href="/"><button type="button">View All</button></a>
+            {% endif %}
+        </form>
+
+        {% if indexed_pets %}
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Type</th>
+                <th>Details</th>
+                <th>Age</th>
+                <th>Stay</th>
+                <th>Grooming</th>
+                <th>Total Price</th>
+                <th>Action</th>
+            </tr>
+            {% for index, pet in indexed_pets %}
+            <tr>
+                <td>{{ pet.name }}</td>
+                <td>{{ pet.type }}</td>
+                <td>
+                    {% if pet.type == 'DOG' %}
+                        {{ pet.size | capitalize }} ({{ "%g"|format(pet.weight) }} lbs)
+                    {% else %}
+                        -
+                    {% endif %}
+                </td>
+                <td>{{ pet.age }}</td>
+                <td>{{ pet.stayDays }} days</td>
+                <td>{{ pet.grooming if pet.type == 'DOG' else 'N/A' }}</td>
+                <td>${{ "%.2f"|format(pet.totalPrice) }}</td>
+                <td>
+                    <form action="/checkout/{{ index }}" method="POST">
+                        <button type="submit">Check Out</button>
+                    </form>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+        {% else %}
+            <p>No pets are currently checked in.</p>
+        {% endif %}
+    </div>
+
+    <!-- Pet History for billing purposes -->
+    <div class="box">
+        <h3>Pet History</h3>
+
+        {% if history %}
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Type</th>
+                <th>Details</th>
+                <th>Stay</th>
+                <th>Grooming</th>
+                <th>Amount Paid</th>
+            </tr>
+            {% for record in history %}
+            <tr>
+                <td>{{ record.name }}</td>
+                <td>{{ record.type }}</td>
+                <td>
+                    {% if record.type == 'DOG' %}
+                        {{ record.size | capitalize }} ({{ "%g"|format(record.weight) }} lbs)
+                    {% else %}
+                        -
+                    {% endif %}
+                </td>
+                <td>{{ record.stayDays }} days</td>
+                <td>{{ record.grooming if record.type == 'DOG' else 'N/A' }}</td>
+                <td>${{ "%.2f"|format(record.totalPrice) }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        {% else %}
+            <p>No pets have been checked out.</p>
+        {% endif %}
+    </div>
+
+    <!-- Footer for logo information and attribution -->
+    <footer>
+        Logo designed by <a href="https://commons.wikimedia.org/wiki/File:Pet_Discount_Logo.png">Pet Discount Inc.</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons. No changes were made to this logo.
+    </footer>
+
+    <!-- Script to display proper boxes after selecting dog or cat -->
+    <script>
+        function toggleDogFields() {
+            const isDog = document.getElementById("petType").value === "DOG";
+            document.getElementById("dogFields").style.display = isDog ? "inline" : "none";
+            document.getElementById("weightInput").required = isDog;
+        }
+    </script>
+</body>
+</html>

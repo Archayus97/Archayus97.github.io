@@ -1,0 +1,49 @@
+-------------------------------------------------
+
+Application Information:
+
+Pet Boarding Application
+Created by Austin Leaverton
+CS-499 Capstone @ SNHU
+11/29/2026
+
+
+--------------------------------------------------
+
+Installation Requirements:
+
+Python 3.8 or newer
+
+Packages - Flask and pymongo
+
+MongoDB Community Server
+
+MongoDB Compass - For visual representation of database
+
+
+----------------------------------------------------
+
+How to Run:
+
+Start MongoDB server on mongodb://localhost:27017
+
+Run the application (python app.py)
+
+Open http://127.0.0.1:5000 in a web browser
+
+
+-----------------------------------------------------
+
+Additional Notes:
+
+I created this program within Microsoft VS Code. It is currently in debug mode. 
+
+The application can also be started by running the app.py file within VS Code 
+and CTRL + Left-Clicking the link within the terminal.
+
+Otherwise, it can be run inside Powershell if you're in the right directory
+
+Logo Attribution - Pet Discount Inc., CC BY-SA 3.0, via Wikimedia Commons
+
+
+------------------------------------------------------
