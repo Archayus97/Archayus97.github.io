@@ -9,7 +9,7 @@ I chose to pursue three enhancements on a single artifact to achieve all require
 Here is a link to the original artifact: [IT-145 Final Program.rap](https://github.com/Archayus97/Archayus97.github.io/blob/main/IT-145%20Final%20Program.rap)
 
 ## **Code Review**
-Here is a link to my code review for my initial artifact: [Link pending YouTube upload]
+Here is a link to my code review for my initial artifact: [Code Review](https://youtu.be/duvTCK1bQMQ)
 
 ## **Enhancement One**
 I chose my Pet Boarding Raptor Flowchart application for my first enhancement. It is designed as a visual representation of the flow of a pet boarding program. The artifact does not have any functionality other than the visual representation. I created it in September of 2022 during my IT-145 Foundation in Application Development course. The flowchart allows user input to intake a dog or cat for pet boarding purposes. It asks for the type of pet, name, age, and length of stay as user input. It also includes a question for grooming services if the pet type is dog. It provides a brief confirmation upon accepting the inputs, then resets.
