@@ -1,4 +1,4 @@
-# CS-499 ePortfolio
+# **CS-499 ePortfolio**
 
 ## **Table of Contents**
 1. [Introduction](#introduction)
@@ -8,18 +8,18 @@
 5. [Enhancement One](#enhancement-one)
 6. [Enhancement Two](#enhancement-two)
 7. [Enhancement Three](#enhancement-three)
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## **Introduction** 
 Hello! My name is Austin Leaverton. I'm on track to finish SNHU's Computer Science Program in December 2026. I created this GitHub page to showcase the skills and abilities I've acquired since starting the Computer Science program in 2022. 
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## **Self Assessment**
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## **Artifact**
 I chose to pursue three enhancements on a single artifact to achieve all required course outcomes. I selected my IT-145 Final Project, which was a Raptor Flowchart representing a visualization of a Pet Boarding Application. The original artifact serves solely as a visual aid to see how an application would function step-by-step. It allows the user to input pet details for intake before presenting a confirmation. It resets after each run. This artifact serves as a solid foundation for all three enhancements to showcase my Computer Science skills and abilities I've acquired thus far. 
 
 Here is a link to the original artifact: [IT-145 Final Program.rap](https://github.com/Archayus97/Archayus97.github.io/blob/main/IT-145%20Final%20Program.rap)
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## **Code Review**
 I performed a comprehensive code review of my initial artifact and uploaded the video to YouTube. In this review, I was able to provide an in-depth overview of its functionality and various flaws. 
 
@@ -31,7 +31,7 @@ I performed a comprehensive code review of my initial artifact and uploaded the 
 </div>
 
 [YouTube Link](https://www.youtube.com/watch?v=duvTCK1bQMQ)
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## **Enhancement One**
 I chose my Pet Boarding Raptor Flowchart application for my first enhancement. It is designed as a visual representation of the flow of a pet boarding program. The artifact does not have any functionality other than the visual representation. I created it in September of 2022 during my IT-145 Foundation in Application Development course. The flowchart allows user input to intake a dog or cat for pet boarding purposes. It asks for the type of pet, name, age, and length of stay as user input. It also includes a question for grooming services if the pet type is dog. It provides a brief confirmation upon accepting the inputs, then resets.
 
@@ -56,7 +56,8 @@ Within this test case, we can see that the program functions properly within the
 
 
 Here is a link to the files contained in my first enhancement: [Enhancement One](https://github.com/Archayus97/Archayus97.github.io/tree/Enhancement-One)
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 ## **Enhancement Two**
 I chose the same artifact as my first enhancement, the Pet Boarding Raptor Flowchart application. It was designed as a visual representation of the flow of a pet boarding program. It was created in 2022 during my IT-145 Foundation in Application Development course. This artifact collects pet information from user input and provides a confirmation of the pet being checked-in before resetting. This artifact is a solid foundation for all three enhancements in this course. The artifact shows my initial skills with databases and algorithms in sequential execution and initialization, conditional branching, data types, and string concatenation. However, these skills are only tested at the basic level with the initial artifact. Following my first enhancement, I took my recently translated Python application and made an enhancement to the algorithms and data structure aspects of it. 
 
@@ -79,7 +80,8 @@ For my second enhancement, I was able to successfully test the search and checko
 <img width="644" height="1194" alt="image" src="https://github.com/user-attachments/assets/15d9069d-9135-40c8-a28b-60335bd15d93" />
 
 Here is a link to the files contained in my second enhancement: [Enhancement Two](https://github.com/Archayus97/Archayus97.github.io/tree/Enhancement-Two)
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 ## **Enhancement Three**
 I chose the same artifact as my first enhancement, the Pet Boarding Raptor Flowchart application. It was designed as a visual representation of the flow of a pet boarding program. It was created in 2022 during my IT-145 Foundation in Application Development course. This artifact collects pet information from user input and provides a confirmation of the pet being checked-in before resetting. This artifact is a solid foundation for all three enhancements in this course, serving as a baseline visualization of application flow. The artifact shows my initial software development skills with program design, data collection, and decision branching. However, these skills are only tested at the basic level with the initial artifact. After finishing my second enhancement, which involved adding pricing structures, a search function, and a checkout function, I made an enhancement to the database aspect of my application. 
 
