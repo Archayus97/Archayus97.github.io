@@ -23,7 +23,10 @@ Here is a link to the original artifact: [IT-145 Final Program.rap](https://gith
 ## **Code Review**
 I performed a comprehensive code review of my initial artifact and uploaded the video to YouTube. In this review, I was able to provide an in-depth overview of its functionality and various flaws. 
 
-Here is a link to my code review for my initial artifact: [Code Review](https://youtu.be/duvTCK1bQMQ)
+<div style="display: flex; justify-content: center;">
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/duvTCK1bQMQ?si=mPNEnb_guVP1h46l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 
 ## **Enhancement One**
 I chose my Pet Boarding Raptor Flowchart application for my first enhancement. It is designed as a visual representation of the flow of a pet boarding program. The artifact does not have any functionality other than the visual representation. I created it in September of 2022 during my IT-145 Foundation in Application Development course. The flowchart allows user input to intake a dog or cat for pet boarding purposes. It asks for the type of pet, name, age, and length of stay as user input. It also includes a question for grooming services if the pet type is dog. It provides a brief confirmation upon accepting the inputs, then resets.
