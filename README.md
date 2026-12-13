@@ -24,7 +24,10 @@ Here is a link to the original artifact: [IT-145 Final Program.rap](https://gith
 I performed a comprehensive code review of my initial artifact and uploaded the video to YouTube. In this review, I was able to provide an in-depth overview of its functionality and various flaws. 
 
 <div style="display: flex; justify-content: center;">
-  <iframe width="560" height="315" src="https://www.youtube.com/embed/duvTCK1bQMQ?si=mPNEnb_guVP1h46l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe width="560" height="315"
+    src="https://www.youtube.com/embed/duvTCK1bQMQ?si=mPNEnb_guVP1h46l"
+    title="YouTube video player" allowfullscreen>
+  </iframe>
 </div>
 
 
