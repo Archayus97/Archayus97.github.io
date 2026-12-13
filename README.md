@@ -86,4 +86,10 @@ I implemented server-side input validation to enhance the security aspect of the
 
 This was the most difficult enhancement as my initial skills in HTML and Flask were lacking. I did have previous experience working with them, but that was restricted to adjusting existing code in past projects versus creating my own code from scratch. I consulted with various HTML and Flask glossaries/dictionaries to recall each element I needed to create this application. Attempting to create the proper look and feel of the application within my HTML index took many attempts. This involved adjusting the font size, border visibility, centering, and I struggled with creating the history table as well. Upon initial implementation, it brought many syntax errors with it as I failed to call for the history table both checkin & checkout properly. Upon throwing the error, it took quite some time to find these two simple mistakes, since it was throwing the errors to a different section of my code (load_data). However, I was able to squash all errors and create a fully functioning application within a webpage that is lightweight, user-friendly, and visually appealing. One of my initial goals is still met: the application can still be used by someone with minimal computer and technology experience. 
 
+### **Enhancement Three Test Case**
+
+I created a video showcasing the full functionality of the final enhancement to the initial program. In this video, we can see that the input error-handling is successful, as the check-in process cannot be completed without valid inputs. By utilizing an interactive table for checked-in pets and pet history, it greatly reduces the chances of mistakenly checking out the incorrect pet. 
+
+https://github.com/user-attachments/assets/58eea94f-0d0d-4ae1-9cbb-367ac62b7256
+
 Here is a link to the files contained in my final enhancement: [Enhancement Three](https://github.com/Archayus97/Archayus97.github.io/tree/Enhancement-Three)
