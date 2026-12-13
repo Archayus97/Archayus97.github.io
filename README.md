@@ -1,11 +1,19 @@
 # CS-499 ePortfolio
 
 ## **Table of Contents**
-1. Testing
-{:toc}
+1. [Introduction](#introduction)
+2. [Self-Assessment](#self-assessment)
+3. [Artifact](#artifact)
+4. [Code Review](#code-review)
+5. [Enhancement One](#enhancement-one)
+6. [Enhancement Two](#enhancement-two)
+7. [Enhancement Three](#enhancement-three)
 
 ## **Introduction** 
 Hello! My name is Austin Leaverton. I'm on track to finish SNHU's Computer Science Program in December 2026. I created this GitHub page to showcase the skills and abilities I've acquired since starting the Computer Science program in 2022. 
+
+## **Self Assessment**
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 ## **Artifact**
 I chose to pursue three enhancements on a single artifact to achieve all required course outcomes. I selected my IT-145 Final Project, which was a Raptor Flowchart representing a visualization of a Pet Boarding Application. The original artifact serves solely as a visual aid to see how an application would function step-by-step. It allows the user to input pet details for intake before presenting a confirmation. It resets after each run. This artifact serves as a solid foundation for all three enhancements to showcase my Computer Science skills and abilities I've acquired thus far. 
@@ -30,6 +38,13 @@ This first enhancement achieves the first two course outcomes:
 By translating a program to Python, a widely used programming language, I am reaching more diverse audiences and showing my adaptability to translate logic between the two languages. Raptor is designed as a learning tool, whereas Python is used by many in real-world scenarios. I also built the code so that the script can be imported into existing programs, allowing for external contributions by others. With the added error handling, it allows for inexperienced individuals to use the program. For example, a front desk associate at a pet boarding business could easily use the program without worrying about crashing it upon an invalid entry. I added clear and concise comments throughout the code and above each code block. This shows technically sound documentation where others can easily understand the code at first glance. The comments allow even those without coding experience to understand each part of the application and how they function together. 
 
 When converting the flowchart to Python, I learned that a direct translation was more cumbersome than I initially realized. This was the first hurdle I ran into. A direct 1:1 translation of the logic wouldn’t be sufficient as a functioning program. With only IF/ELSE statements, it is extremely lacking. This led me to implement a while-loop to keep the program running after entries. The error-handling I implemented was necessary. When I tested the program, it would crash anytime I entered an invalid entry. After this, I still found it difficult to test the functionality, so I added the JSON database so I could monitor the remaining spaces and test that each decrement was counted and saved. Although I could still refer to my initial pseudocode for the core functions, I had to pivot and create new code for these added features and changes so that the application performs successfully. JSON databases were not my strong suit as well, so I had to refer to my Travlr Project from CS-465 to recall how to implement one properly. Since doing so, I have a better understanding of how I can tackle the next enhancements by expanding the database functionality.
+
+### **Enhancement One Test Case**
+
+Within this test case, we can see that the program functions properly within the terminal window. The first test shows a successful dog input with pet name: Test, pet age: 5, number of days: 3, and no grooming. Input error-handling is seen for the dog named "Test3" when I attempt to input an invalid pet type, pet age, and number of days for stay. 
+
+<img width="735" height="794" alt="image" src="https://github.com/user-attachments/assets/cc332a95-839b-42b4-8de0-11cae0981ff6" />
+
 
 Here is a link to the files contained in my first enhancement: [Enhancement One](https://github.com/Archayus97/Archayus97.github.io/tree/Enhancement-One)
 
