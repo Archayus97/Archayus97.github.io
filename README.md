@@ -25,7 +25,7 @@ I performed a comprehensive code review of my initial artifact and uploaded the 
 
 <div style="display: flex; justify-content: center;">
   <iframe width="560" height="315"
-    src="https://www.youtube.com/embed/duvTCK1bQMQ?si=mPNEnb_guVP1h46l"
+    src="https://www.youtube.com/embed/duvTCK1bQMQ"
     title="YouTube video player" allowfullscreen>
   </iframe>
 </div>
