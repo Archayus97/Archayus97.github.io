@@ -92,6 +92,9 @@ This was the most difficult enhancement as my initial skills in HTML and Flask w
 
 I created a video showcasing the full functionality of the final enhancement to the initial program. In this video, we can see that the input error-handling is successful, as the check-in process cannot be completed without valid inputs. By utilizing an interactive table for checked-in pets and pet history, it greatly reduces the chances of mistakenly checking out the incorrect pet. 
 
-<video src="[path/to/video](https://github.com/Archayus97/Archayus97.github.io/blob/Enhancement-Three/Test%20Video/Full%20Functionality%20720p).mp4" width="320" height="240" controls></video>
+<iframe width="315" height="560"
+  src="https://www.youtube.com/embed/vCwagWAjJZc"
+  title="Short player" allowfullscreen>
+</iframe>
 
 Here is a link to the files contained in my final enhancement: [Enhancement Three](https://github.com/Archayus97/Archayus97.github.io/tree/Enhancement-Three)
