@@ -64,6 +64,11 @@ By adding weight classes and pricing structures, I improved the application beyo
   
 This enhancement was quite the task. I learned to manage trade-offs in my design choices and implement complex algorithmic principles. The first struggle I ran into was modifying my JSON database to expand its functionality. I learned to refactor it into a dictionary, versus keeping it as integers only. When testing the application throughout my modifications, the major issue I ran into was my catSpaces not properly updating. I kept most of my modifications within the DOG pet type but failed to refactor catSpaces as a dictionary. I realized this when the catSpaces would not increase after performing the checkout function. This is because I had initially left it as an integer in my JSON database. When I refactored it as a dictionary, similar to dogSpaces, I was able to properly reflect the correct amount of spaces available after performing the checkout function. The other issue I ran into was failing to properly implement error-handling in my checkout function. I realized towards the end of my modifications that two pets could share the same name, causing issues in the checkout process. I made the design choice of adding an additional interactive input for the user to select a specific pet from the menu if they share the same name. With all of these implementations, I kept the application lightweight and user-friendly. It can still be used by someone with minimal computer and technology experience. 
 
+### **Enhancement Two Test Case**
+For my second enhancement, I was able to successfully test the search and checkout functions. By adding multiple animals with the same name, we can see that my application will now prompt the user to clarify which specific pet they are looking to checkout. The search function can pull all pets at once, or search for a specific pet name to bring up their details.
+
+<img width="644" height="1194" alt="image" src="https://github.com/user-attachments/assets/15d9069d-9135-40c8-a28b-60335bd15d93" />
+
 Here is a link to the files contained in my second enhancement: [Enhancement Two](https://github.com/Archayus97/Archayus97.github.io/tree/Enhancement-Two)
 
 ## **Enhancement Three**
