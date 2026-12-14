@@ -10,7 +10,7 @@
 7. [Enhancement Three](#enhancement-three)
 
 ## **Introduction** 
-Hello! My name is Austin Leaverton. I am an Honor Roll student at Southern New Hampshire University. I'm on track to finish SNHU's Computer Science Program in December 2026. I created this GitHub page to showcase the skills and abilities I've acquired since starting the Computer Science program in 2022. 
+Hello! My name is Austin Leaverton. I am an Honor Roll student at Southern New Hampshire University. I'm on track to finish SNHU's Computer Science Program in December 2026, and plan to pursue a role in Cybersecurity. I created this GitHub page to showcase the skills and abilities I've acquired since starting the Computer Science program in 2022. 
 
 ## **Self Assessment**
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
