@@ -1,3 +1,5 @@
-theme: "jekyll-theme-midnight"
-title: "Welcome to Austin Leaverton's homepage"
+remote_theme: pages-themes/slate@v0.2.0
+plugins:
+- jekyll-remote-theme
+title: "Welcome to Austin Leaverton's Homepage"
 description: "This is my CS-499 Capstone ePortfolio for SNHU's Computer Science program"
