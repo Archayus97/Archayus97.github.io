@@ -2,7 +2,7 @@
 
 ## **Table of Contents**
 1. [Introduction](#introduction)
-2. [Self Assessment](#self-assessment)
+2. [Self-Assessment](#self-assessment)
 3. [Artifact](#artifact)
 4. [Code Review](#code-review)
 5. [Enhancement One](#enhancement-one)
@@ -12,7 +12,7 @@
 ## **Introduction** 
 Hello! My name is Austin Leaverton. I am an Honor Roll student at Southern New Hampshire University. I'm on track to finish SNHU's Computer Science Program in December 2026, and plan to pursue a role in Cybersecurity. I created this GitHub page to showcase the skills and abilities I've acquired since starting the Computer Science program in 2022. 
 
-## **Self Assessment**
+## **Self-Assessment**
 Completing the Computer Science Program at SNHU has altered my approach for the better in many aspects, including problem-solving and creating resilient, secure, and concise software solutions. By building this ePortfolio, it allowed me to showcase my substantial growth from beginning to understand logic, all the way to developing full-stack applications. This demonstrates my readiness to pursue the technology industry during the next chapter of my life. This program gives me the capabilities to hit the ground running when entering my next role in Cybersecurity, showing my understanding of how software, databases, and networks are built from the ground up.
 
 Throughout this program, I’ve taken many courses that have given me an ever-expanding list of skill sets. In CS-250 (Software Development Lifecycle), I acquired experience in collaborating in a team environment. In that course, I was able to compare different approaches, including Agile and Waterfall, and practice the varying roles of a Scrum team. This included managing sprints, collecting user stories, and shifting the scope of a project. Combining these skills and collaborative assets helps prepare me to work alongside developers, analysts, and other core members within the Computer Science industry. 
